@@ -1,8 +1,7 @@
- Binaries/
- Intermediate/
- Saved/
- ProjectName.opensdf
- ProjectName.sdf
- ProjectName.sln
- ProjectName.v12.suo
- 
+*  Binaries/
+*  Intermediate/
+*  Saved/
+*  ProjectName.opensdf
+*  ProjectName.sdf
+*  ProjectName.sln
+*  ProjectName.v12.suo
